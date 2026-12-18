@@ -105,6 +105,8 @@ X Create Stuff & additions -- keep version 2.1.4b or it causes crashes
 + Popped
 + Create Deep Seas  -- Requires Sodium on Client **Sodium version must remain 0.8.13**
 + Create Deep Seas Lava Fix
++ Create Treaded Trains
++ Create train parts
 
 + mezz_config -- required for JEI update
 + asphodel_api -- required for immersiveoverlays update
@@ -112,27 +114,43 @@ X Create Stuff & additions -- keep version 2.1.4b or it causes crashes
 
 (Only if can be on the server w/o requiring the client to have Voxy enabled. As Voxy is currently set as an optional mod & would like to keep it that way.)
 
-+ Separate Sable Render Distance For Voxy 
++ Separate Sable Render Distance For Voxy
 + Voxy Server Side 
 
-
-
++ Async
++ Async Logger
 
 -- Client --
 
 [] Global Options (Make optional)
++ Create - Xaero's map
+    [] Make optional & bundle w/ minimap choice
++ Airship Charts
+    [] Make optional & bundle w/ minimap choice
 
 -- REMOVE --
 Carry On
 Carry Me
+survival phyisics Staff -- keeps crashing upon use
+
+-- Config Changes --
+[] Disable Toxic Smoke (Burnt Additions)
+[] Reduce Crimson Mosquito spawn (Alex's Mobs)
 
 -- TESTS --
 
-[] Check that Sable sublevels display on minimaps (should be done using Create Auto Logistics)
-[] Verify that Streams reflowing can be added to an existing save
+[X] Check that Sable sublevels display on minimaps (should be done using Create Auto Logistics)
+    { Only displays automated sublevels. Still need something like Airship Charts for showing location of sublevels.}
+[+] Verify that Streams reflowing can be added to an existing save
+    {Seems to work without issues}
 [] Validate that SSRDFV & Voxy Server Side can be optional on the client side
-[] Check if Voxy Server Side is compatible with Voxy World Gen v2
-[] Validate that Immersive Portals works and doesn't crash
-[] Validate if the issues with the survival physics staff are resolved
+    {SSRDVF seems to be incompatible with Sodium. Sodium is required for Create: Deep Seas}
+[+] Check if Voxy Server Side is compatible with Voxy World Gen v2
+[+] Validate that Immersive Portals works and doesn't crash
+[X] Validate if the issues with the survival physics staff are resolved
+    {REMOVED -- Still Crashes}
 [] Validate that the immersive furniture is desirable
-[] Validate if Create: New Furniture is desirable
+    {unknown... It requires external auth & while very custom, it is very complex to build furniture}
+[+] Validate if Create: New Furniture is desirable
+[] Test if Async will work for increasing server performance
+    [] Validate that is compatible with current performance mods
