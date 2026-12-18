@@ -13,30 +13,126 @@ Delete all mods in the mods folder & upload new versions.
 
 -------------------------
 
+-- Needing Updates --
+
++ Amendments
++ Achitectury
++ Areas
++ Balm
++ Beautified Chat Server
++ Burnt
++ Cloth Config v15 API
++ Collective
++ Create Aero
++ Create Big Cannons: Going Ballistic
++ Create encased
++ Create Grappling Hooks
+X Create Stuff & additions -- keep version 2.1.4b or it causes crashes
++ Create Advanced Optimization
++ Create connected
++ Create Copycats+
++ Create Redstone Link GUI
++ Curios API
++ Deployer
++ diegesis
++ entityculling
++ field guide
++ geckoLib 4
++ Gravestone Curios Compatibility
++ Hands on delight
++ homesteads
++ immersive overlays
++ immersive paintings
++ jade
++ journeymap
++ JEI
++ JER
++ Lambdynamiclights
++ ModernFix
++ moonlight lib
++ Random Village Names
++ Redomesticate
++ Room for two
++ Sable Cleanup Tools
++ Simple Voicechat
++ Sophisticated Backpacks
++ Sophisticated core
++ Sound phyisics remastered
++ supplemnetaries
++ the roads more traveled
++ underground worlds
++ Create Radars
++ Kotlin for Forge
++ Aero Portals
++ better advanced tooltips
++ Roxy
 
 -- Neoforge & MC --
 
+21.1.268
 
 -- Data Packs --
 
 
 -- Server --
-Bluemap addons for Create & Aero
+
 
 -- Both --
-Loconautics
-Create Deep Seas
-Create Coasters
-Immersive Portals Aeronautics (if it behaves & doesn't crash)
++ Loconautics
++ Create Coasters simulated
++ Create Automated Logistics
++ Sophisticated create integration
++ Create Sophisticated Air Tank
++ critters and comanions
++ Create: FireFighters
++ burnt firefighters
++ better days
++ living wind
++ Streams Reflowing
++ Create Aero Placeable Wheels
++ Pet the Frogs and More!
++ Create: Mobile Packages
++ Immersive Portals Revamed
++ Immersive Optimization
++ Immersive Furniture
++ Delightful Creators
++ Create : New Furnitures
++ Better Compatibility Checker
++ Envelope
++ Create: Envelope
++ Create More: Package Couriers
++ Serene Shrubbery
++ Popped
++ Create Deep Seas  -- Requires Sodium on Client **Sodium version must remain 0.8.13**
++ Create Deep Seas Lava Fix
 
-Create: FireFighters
-burnt firefighters
++ mezz_config -- required for JEI update
++ asphodel_api -- required for immersiveoverlays update
 
-Easy Server Optimization
+
+(Only if can be on the server w/o requiring the client to have Voxy enabled. As Voxy is currently set as an optional mod & would like to keep it that way.)
+
++ Separate Sable Render Distance For Voxy 
++ Voxy Server Side 
+
+
 
 
 -- Client --
 
+[] Global Options (Make optional)
 
 -- REMOVE --
-Packet Fixer (redundant w/ ESO)
+Carry On
+Carry Me
+
+-- TESTS --
+
+[] Check that Sable sublevels display on minimaps (should be done using Create Auto Logistics)
+[] Verify that Streams reflowing can be added to an existing save
+[] Validate that SSRDFV & Voxy Server Side can be optional on the client side
+[] Check if Voxy Server Side is compatible with Voxy World Gen v2
+[] Validate that Immersive Portals works and doesn't crash
+[] Validate if the issues with the survival physics staff are resolved
+[] Validate that the immersive furniture is desirable
+[] Validate if Create: New Furniture is desirable
