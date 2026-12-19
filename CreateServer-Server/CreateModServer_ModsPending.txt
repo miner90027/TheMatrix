@@ -138,10 +138,6 @@ Immersive Furniture
     [] Make optional & bundle w/ minimap choice
 
 -- REMOVE --
-Carry On
-Carry Me
-survival phyisics Staff -- keeps crashing upon use
-dragon Mounts remastered -- causes crashes when editing configs
 
 -- Config Changes --
     -- Server --

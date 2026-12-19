@@ -155,16 +155,6 @@ hash = "ad215cd8ecda2d49298edc6a4388948cdaeeb9b77cd9206f72c4f6f37d91558b"
 metafile = true
 
 [[files]]
-file = "mods/carry-me.pw.toml"
-hash = "fe0a093bcc57041ff4778207e2a9148a1c9d56a9407e14ab90e646d7d88852ba"
-metafile = true
-
-[[files]]
-file = "mods/carry-on.pw.toml"
-hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
-metafile = true
-
-[[files]]
 file = "mods/chat-heads.pw.toml"
 hash = "16431ebe23e08d1d98e28e51ad76b675f2a7ed8a79234b68cb9c122a768cae5f"
 metafile = true
@@ -282,11 +272,6 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics-compatability.pw.toml"
 hash = "d66f3ca71587c7ab8076f4a0154b0d3aa2f043c29c6373f2b8b2e5d6c3c3e91f"
-metafile = true
-
-[[files]]
-file = "mods/create-aeronautics-survival-physics-staff.pw.toml"
-hash = "fd1a6bf689cf7ceefc0aef6ba16fd0875a3df2b768462392136b07ef92d1ef3b"
 metafile = true
 
 [[files]]
@@ -497,11 +482,6 @@ metafile = true
 [[files]]
 file = "mods/diegesis.pw.toml"
 hash = "32f76942ddbfcc74ee1b15c84de8551c450e39c0db72ec84f36349f2dcc64207"
-metafile = true
-
-[[files]]
-file = "mods/dmr.pw.toml"
-hash = "2950b700775d59cddf7bbf8fe2c60b60181a21d02468053cd19971ddcea49541"
 metafile = true
 
 [[files]]
