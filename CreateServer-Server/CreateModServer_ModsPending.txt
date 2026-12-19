@@ -10,7 +10,9 @@ Update run.bat & .sh to use the updated neoforge version number
 Update Crafty settings to use the new neoforge jar
 
 Delete all mods in the mods folder & upload new versions. 
+Use terminal to copy the configs to the server (Only if changed from default or what the server had previously)
 
+scp -r -P * config miner90027@*:/home/miner90027/backups/crafty/servers/c6ea8265-894a-46da-bcaa-0b44933f27b0/
 -------------------------
 
 -- Mods used for testing, incompatible on server --
@@ -139,15 +141,16 @@ Immersive Furniture
 Carry On
 Carry Me
 survival phyisics Staff -- keeps crashing upon use
+dragon Mounts remastered -- causes crashes when editing configs
 
 -- Config Changes --
     -- Server --
-[] Disable Toxic Smoke (Burnt Additions)
-[] Reduce Crimson Mosquito spawn (Alex's Mobs)
-[] Configure day lenght (Better Days)
+[+] Disable Toxic Smoke (Burnt Additions)
+[+] Reduce Crimson Mosquito spawn (Alex's Mobs)
+[+] Configure day lenght (Better Days)
     [-] Confugre Serene Seasons Day Lenght to match (Serene Seasons)
         {Automaticly syncs}
-[] Reduce fire spread rate (Burnt Basic)
+[+] Reduce fire spread rate (Burnt Basic)
 
     -- Client --
 [] Reduce default Voxy render distance (Voxy)
