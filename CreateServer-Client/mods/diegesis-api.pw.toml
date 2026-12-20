@@ -1,0 +1,13 @@
+name = "Diegesis"
+filename = "diegesis-neoforge-1.21.1-1.0.0-beta.28.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pyljrXOa/versions/rU1INjqu/diegesis-neoforge-1.21.1-1.0.0-beta.28.jar"
+hash-format = "sha512"
+hash = "67a11461169c95ddb9a046841b8545b4293e4e6543a52848ac290acd057e6a8b54a9a4b9bffdcdbf7b36426c6b49a131b0aa0c6e5f435c99d32355ac918e5982"
+
+[update]
+[update.modrinth]
+mod-id = "pyljrXOa"
+version = "rU1INjqu"

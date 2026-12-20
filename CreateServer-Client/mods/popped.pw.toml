@@ -1,0 +1,13 @@
+name = "Popped!"
+filename = "popped-neoforge-1.21.1-1.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Y2zh0wv3/versions/9FzZRvAZ/popped-neoforge-1.21.1-1.7.jar"
+hash-format = "sha512"
+hash = "9634cc4528585fd8195072b5bd3555ac4ebaa827c588748a7840268e102d15f97f85d53414b3fd146c1879704cc5603edd6d0fe09ab9b2cc8f228db9dfd6cc87"
+
+[update]
+[update.modrinth]
+mod-id = "Y2zh0wv3"
+version = "9FzZRvAZ"

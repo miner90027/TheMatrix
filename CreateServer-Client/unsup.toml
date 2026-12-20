@@ -24,12 +24,16 @@ description = "Does not install any mini-map or worldmap mods."
 
 [metafile.journeymap]
 flavors = "journeymap"
+[metafile.airship-charts]
+flavors = "journeymap"
 
 [metafile.xaeros-minimap]
 flavors = "xaero"
 [metafile.xaeros-world-map]
 flavors = "xaero"
 [metafile.xaero-train-map]
+flavors = "xaero"
+[metafile.create-xaeros-map]
 flavors = "xaero"
 
 #######################################
@@ -72,6 +76,21 @@ flavors = ["particles_fancy", "particles_reduced"]
 
 [metafile.simple-weather]
 flavors = "particles_reduced"
+
+#######################################
+###          Options Sync           ###
+#######################################
+
+[flavor_groups.options]
+name = "Sync Options"
+description = "Installs the Global Options mod which tells Minecraft to use your keybinds and settings from your main install of Minecraft. This is useful if you have multiple instances of Minecraft and want to keep your settings the same across all of them. Known to work on Windows."
+
+[[flavor_groups.options.choices]]
+id = "options_on"
+name = "yes"
+[[flavor_groups.options.choices]]
+id = "options_off"
+name = "no"
 
 #######################################
 ###       Sound Enhancements        ###
@@ -119,6 +138,8 @@ flavors = "view_on"
 [metafile.roxy]
 flavors = "view_on"
 [metafile.voxy-worldgen]
+flavors = "view_on"
+[metafile.voxy-server-side]
 flavors = "view_on"
 
 #######################################

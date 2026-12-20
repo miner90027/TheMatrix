@@ -1,13 +1,13 @@
 name = "Immersive Paintings"
-filename = "immersive_paintings-neoforge-1.21.1-0.8.0.jar"
+filename = "immersive_paintings-neoforge-1.21.1-0.8.2.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "c7c2f876d306823dfccaa30339057dc467e43cb2"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/6txNkua3/versions/8fksg6yl/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
+hash-format = "sha512"
+hash = "7dcccc973ffc01ca3a34f94ad67298fb6dfcef7666bcc23bf1b576cb3fe073d817afcf059465e0aecdb47de0e8b460831470f211a11b375b8719dcda7cae1046"
 
 [update]
-[update.curseforge]
-file-id = 9314314
-project-id = 639584
+[update.modrinth]
+mod-id = "6txNkua3"
+version = "8fksg6yl"

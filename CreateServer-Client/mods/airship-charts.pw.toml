@@ -1,0 +1,13 @@
+name = "Airship Charts"
+filename = "airshipcharts-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f4f869450d528d0e5206a960cf4d8cc11173ac17"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8957931
+project-id = 1708964

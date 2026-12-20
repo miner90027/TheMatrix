@@ -1,13 +1,13 @@
 name = "Underground Worlds"
-filename = "undergroundworlds-neoforge-3.0.2-1.21.1.jar"
+filename = "undergroundworlds-neoforge-3.0.4-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "681d8c8d6a8960c112c7f2499a2bfefb05bd4901"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/g9fDJQZe/versions/VDpOQWHP/undergroundworlds-neoforge-3.0.4-1.21.1.jar"
+hash-format = "sha512"
+hash = "94637871b37d89908629b262632c72e88cc29a4dd6aacb73ea17ab76652bd8f295dcbc3b4d2cf54607e0b0c4e6dd523f131d1e7c26c5f030e93d418f8f258159"
 
 [update]
-[update.curseforge]
-file-id = 8173750
-project-id = 918314
+[update.modrinth]
+mod-id = "g9fDJQZe"
+version = "VDpOQWHP"

@@ -1,13 +1,13 @@
 name = "Areas"
-filename = "areas-1.21.1-7.0.jar"
-side = "both"
+filename = "areas-1.21.1-8.1.jar"
+side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "c527fe75c4a7ddd0ba779e76e5881176149202e5"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/NWvsqJ2Z/versions/9eVnwLoS/areas-1.21.1-8.1.jar"
+hash-format = "sha512"
+hash = "3f26a88915c7210d92da88daa293132ec5a7c0ee591f5c594ba9613e471063a85e2abc23cb68ec2eb210549108b2299382e36d39bd142b9554bfd221f405cb40"
 
 [update]
-[update.curseforge]
-file-id = 9276950
-project-id = 391701
+[update.modrinth]
+mod-id = "NWvsqJ2Z"
+version = "9eVnwLoS"

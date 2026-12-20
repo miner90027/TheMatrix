@@ -1,0 +1,13 @@
+name = "Create: Envelope"
+filename = "create_envelope-1.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4ea9bee9264731e0a2bc9831a1d6642385c00bfc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9779237
+project-id = 1698695

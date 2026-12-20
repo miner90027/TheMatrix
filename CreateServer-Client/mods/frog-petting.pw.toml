@@ -1,0 +1,13 @@
+name = "Pet Frogs and More!"
+filename = "frog-petting-5.0+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gDxQ0Xdq/versions/14kSclEY/frog-petting-5.0%2B1.21.jar"
+hash-format = "sha512"
+hash = "6841b1084984f3230f38dc9a996a9e6d574e89062c7dafad825269fc4f37c28c0212d5b20914a3163bb6230600ca8d1ec6b35fb56ad68740e1c33df90dc971c1"
+
+[update]
+[update.modrinth]
+mod-id = "gDxQ0Xdq"
+version = "14kSclEY"
