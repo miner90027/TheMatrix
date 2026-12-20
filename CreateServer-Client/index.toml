@@ -600,8 +600,8 @@ hash = "a9cab3f6b464a600e50b7eb3b4862c2fa640ae7ce804e812250e6caca4740133"
 metafile = true
 
 [[files]]
-file = "mods/diegesis.pw.toml"
-hash = "a87906a9e1498dba2437bc42de85f1214ec06c860681e00b0ad058d50cf27b8c"
+file = "mods/diegesis-api.pw.toml"
+hash = "5df8e50162827efd3b2285f1cc5559ffa9fab3cefcb10583fa2fcbaed73f1d72"
 metafile = true
 
 [[files]]
