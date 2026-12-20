@@ -1,13 +1,13 @@
 name = "Random Village Names"
-filename = "randomvillagenames-1.21.1-6.0.jar"
+filename = "randomvillagenames-1.21.1-5.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "1fda82459008eafbf1615898eb8d50fd82d69464"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/N0ytbukx/versions/icgy6rDJ/randomvillagenames-1.21.1-5.0.jar"
+hash-format = "sha512"
+hash = "1a55cc884500a2756c45e4b07e43fb7563875d867f5bd9e28aa61b3850c5aeb4bc22c61065043d5b42f82b92b16c1e42747477e956575ea53912cfbbeea77747"
 
 [update]
-[update.curseforge]
-file-id = 10300590
-project-id = 452299
+[update.modrinth]
+mod-id = "N0ytbukx"
+version = "icgy6rDJ"

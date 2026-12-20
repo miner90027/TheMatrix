@@ -1031,7 +1031,7 @@ metafile = true
 
 [[files]]
 file = "mods/random-village-names.pw.toml"
-hash = "2b35c2903fc510065cc3226d8a8359a3c161c3c48d6b015246ee515557580277"
+hash = "eea511e2f0dad9f7311b992aa1ade963e53d617700145444acdda6c2350770ed"
 metafile = true
 
 [[files]]
