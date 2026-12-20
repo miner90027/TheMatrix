@@ -10,5 +10,5 @@ hash = "1696e42be3352391dc654110036fa57861fa8a394ad6f6308db6ffc2c0c41bcc"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.265"
+neoforge = "21.1.268"
 unsup = "1.3.0"
