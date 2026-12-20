@@ -96,7 +96,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
+hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
