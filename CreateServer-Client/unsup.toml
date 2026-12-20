@@ -137,8 +137,6 @@ flavors = "view_on"
 flavors = "view_on"
 [metafile.roxy]
 flavors = "view_on"
-[metafile.voxy-worldgen]
-flavors = "view_on"
 [metafile.voxy-server-side]
 flavors = "view_on"
 
