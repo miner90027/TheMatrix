@@ -1136,7 +1136,7 @@ metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "4b6938ec6371baae9ac9e6f427be8e977b05ea551504e320cc6ccc8362bc7e63"
+hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
 metafile = true
 
 [[files]]
