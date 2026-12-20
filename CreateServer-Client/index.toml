@@ -836,7 +836,7 @@ metafile = true
 
 [[files]]
 file = "mods/journeymap.pw.toml"
-hash = "28aa9687340a55b5ed47f19d221c2c0a530411a4d25f9885ee9ff4bb56528a7b"
+hash = "44220acd2c8e47d60804de0f538f7d9199305a420802201b2e93c9ce7386828f"
 metafile = true
 
 [[files]]
