@@ -326,7 +326,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeroportals.pw.toml"
-hash = "54348bea5f2bbe07e7f191afe28135b4909cac34f3e627c768dae5284dc7048d"
+hash = "1fef02ebdc90977253270e4a82cbc70853c6622201769fa1af38a415ce6e0c60"
 metafile = true
 
 [[files]]
