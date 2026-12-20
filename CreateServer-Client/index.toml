@@ -595,6 +595,11 @@ hash = "5df8e50162827efd3b2285f1cc5559ffa9fab3cefcb10583fa2fcbaed73f1d72"
 metafile = true
 
 [[files]]
+file = "mods/dmr.pw.toml"
+hash = "f0849fc220ab38735f36e04cfeb3bebed09df20194199bcb542cfbf93a240a6e"
+metafile = true
+
+[[files]]
 file = "mods/dungeons-and-taverns.pw.toml"
 hash = "b9244dca740d333c22f3425991fdd2fd40d3ae12384079a40a6fb7d4bca18a18"
 metafile = true
