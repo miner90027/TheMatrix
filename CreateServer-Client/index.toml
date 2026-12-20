@@ -766,7 +766,7 @@ metafile = true
 
 [[files]]
 file = "mods/homesteads.pw.toml"
-hash = "939d874f8ee4e4d019032f4a9daa6725994d2b4c5345ddf9126f0a23f3466cd5"
+hash = "06158cf0ed40f1f79b56a93dffb3bae9235a6dd301d1637fb858ebee56592982"
 metafile = true
 
 [[files]]
