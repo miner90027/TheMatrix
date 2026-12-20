@@ -1,13 +1,13 @@
 name = "Create : New Furnitures"
-filename = "create_new_furnitures-2.0.7.jar"
+filename = "create_new_furnitures-2.0.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "46cab13f6b21e36465267abbf48104c57ad6131e"
+hash = "3348290af685e08fd717515f548b8b32afba93a9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10436144
+file-id = 10183242
 project-id = 1162995
