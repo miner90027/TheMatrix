@@ -760,8 +760,8 @@ hash = "d02f4ccb4be3aeb74c2c42509384b808535646875c9b5443fd1269b4f7a7d568"
 metafile = true
 
 [[files]]
-file = "mods/hands-on-delight.pw.toml"
-hash = "a9102386f852fc242c8adc9d81aa21a9710750638c47bfa3506f7788eddd9e78"
+file = "mods/handson-delight.pw.toml"
+hash = "7a0c766563884c8ff6f340c7392fd1b11ee51f4394036b481650a852660ccb46"
 metafile = true
 
 [[files]]
