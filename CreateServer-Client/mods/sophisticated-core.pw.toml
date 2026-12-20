@@ -3,11 +3,11 @@ filename = "sophisticatedcore-1.21.1-1.5.51.2541.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "4da04f1b3881aeb792eea8ce70d0a81dea8ef1a5"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/nmoqTijg/versions/MeaGiakb/sophisticatedcore-1.21.1-1.5.51.2541.jar"
+hash-format = "sha512"
+hash = "e12b8815b7f29e917c13556f8a8aad852cbb9512463ae7c2ac5171bce8d41935c76a39d4531a67c8ee12ba469c2b4f219343b2363f166cf24540ef97b20d4d26"
 
 [update]
-[update.curseforge]
-file-id = 10407985
-project-id = 618298
+[update.modrinth]
+mod-id = "nmoqTijg"
+version = "MeaGiakb"
