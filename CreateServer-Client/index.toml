@@ -460,11 +460,6 @@ hash = "3cf5c899fd967be701272b413207fe27bb360304085d7b27656dac17109f526e"
 metafile = true
 
 [[files]]
-file = "mods/create-new-furnitures.pw.toml"
-hash = "ed72f52d79f29b7ac4738778e1fd51876ae3f6a76fbcb7cd2507efa0e21cbfe5"
-metafile = true
-
-[[files]]
 file = "mods/create-ornithopter-glider.pw.toml"
 hash = "ee3e9dfe0d1dd810c1ea32dde0f1cff98ab4bf14d220587d4255bf43e5d36438"
 metafile = true
