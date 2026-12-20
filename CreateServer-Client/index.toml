@@ -31,7 +31,7 @@ metafile = true
 
 [[files]]
 file = "mods/amendments.pw.toml"
-hash = "20494d65f22122ea88f41fe89faf4a7efb4617e2086f100b1a754bb98a052eca"
+hash = "ebbd7930a1ffe2add75dfbec74c1482905362260c59701f9bcc1768c589d9a5a"
 metafile = true
 
 [[files]]
