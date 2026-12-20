@@ -1,0 +1,13 @@
+name = "Create: Sophisticated Air Tank"
+filename = "sophisticatedairtank-1.1.1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a9008d134ecf68eae50b47d4a7bb56e904beab76"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10153925
+project-id = 1678915

@@ -25,7 +25,7 @@ scp -r -P * config miner90027@*:/home/miner90027/backups/crafty/servers/c6ea8265
 
 -- Neoforge & MC --
 
-21.1.268
+
 
 -- Data Packs --
 
@@ -34,85 +34,17 @@ scp -r -P * config miner90027@*:/home/miner90027/backups/crafty/servers/c6ea8265
 
 
 -- Both --
-+ Loconautics
-+ Create Coasters simulated
-+ Create Automated Logistics
-+ Sophisticated create integration
-+ Create Sophisticated Air Tank
-+ critters and comanions
-+ Create: FireFighters
-+ burnt firefighters
-+ better days
-+ living wind
-+ Streams Reflowing
-+ Create Aero Placeable Wheels
-+ Pet the Frogs and More!
-+ Create: Mobile Packages
-+ Immersive Portals Revamed
-+ Immersive Optimization
-+ Delightful Creators
-+ Create : New Furnitures
-+ Envelope
-+ Create: Envelope
-+ Create More: Package Couriers
-+ Serene Shrubbery
-+ Popped
-+ Create Deep Seas  -- Requires Sodium on Client **Sodium version must remain 0.8.13**
-+ Create Deep Seas Lava Fix
-+ Create Treaded Trains
-+ Create train parts
-+ Create Stuff N' Additions Tank Curios Compat
-
-
-
-(Only if can be on the server w/o requiring the client to have Voxy enabled. As Voxy is currently set as an optional mod & would like to keep it that way.)
-
-+ Separate Sable Render Distance
-    {onley works if some lod mod is installed on the client}
-+ Voxy Server Side 
-
-+ Async
-+ Async Logger
-
 
 Immersive Furniture
+
 -- Client --
 
-[] Global Options (Make optional)
-+ Create - Xaero's map
-    [] Make optional & bundle w/ minimap choice
-+ Airship Charts
-    [] Make optional & bundle w/ minimap choice
 
 -- REMOVE --
 
 -- Config Changes --
     -- Server --
-[+] Disable Toxic Smoke (Burnt Additions)
-[+] Reduce Crimson Mosquito spawn (Alex's Mobs)
-[+] Configure day lenght (Better Days)
-    [-] Confugre Serene Seasons Day Lenght to match (Serene Seasons)
-        {Automaticly syncs}
-[+] Reduce fire spread rate (Burnt Basic)
 
     -- Client --
-[] Reduce default Voxy render distance (Voxy)
 
 -- TESTS --
-
-[X] Check that Sable sublevels display on minimaps (should be done using Create Auto Logistics)
-    { Only displays automated sublevels. Still need something like Airship Charts for showing location of sublevels.}
-[+] Verify that Streams reflowing can be added to an existing save
-    {Seems to work without issues}
-[X] Validate that SSRD & Voxy Server Side can be optional on the client side
-    {SSRD seems to be incompatible with Sodium. Sodium is required for Create: Deep Seas}
-[+] Check if Voxy Server Side is compatible with Voxy World Gen v2
-[+] Validate that Immersive Portals works and doesn't crash
-[X] Validate if the issues with the survival physics staff are resolved
-    {REMOVED -- Still Crashes}
-[U] Validate that the immersive furniture is desirable
-    {unknown... It requires external auth & while very custom, it is very complex to build furniture}
-    {Stash for a future update}
-[+] Validate if Create: New Furniture is desirable
-[+] Test if Async will work for increasing server performance
-    [+] Validate that is compatible with current performance mods
