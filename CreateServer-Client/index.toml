@@ -1256,7 +1256,7 @@ metafile = true
 
 [[files]]
 file = "mods/underground-worlds.pw.toml"
-hash = "b2f8a6b837e4b6d6ec6fe953135ea200fe2bf81efc1afff60c71cf248e4fcb87"
+hash = "3be29141dd25582bfc67b67a23be5648f04a1d4462b7172c01c08f65225ed6ba"
 metafile = true
 
 [[files]]
