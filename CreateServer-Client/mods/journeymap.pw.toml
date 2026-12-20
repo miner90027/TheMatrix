@@ -1,13 +1,13 @@
 name = "JourneyMap"
-filename = "journeymap-neoforge-1.21.1-6.0.11.jar"
+filename = "journeymap-neoforge-1.21.1-6.0.10.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/qolm27Hq/journeymap-neoforge-1.21.1-6.0.11.jar"
+url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/8eitHTkG/journeymap-neoforge-1.21.1-6.0.10.jar"
 hash-format = "sha512"
-hash = "0e8b530c9b3f9ef0bceb1b2fe2aff00c3d52b8bc1834e697f3bea926fc9d76463ed11f1ab15c6fc2ddcdb7e0010a3e9b7cb858bf56d811db768d318ff63ae7b5"
+hash = "0c989c68f11ffcd2c2d83d5544491c678afbcb41076467065e7fbec54c6f80d1425e56a7ba7ad6916766212eae8c521bd7ad743d5b84f87ff0e281d78d68a879"
 
 [update]
 [update.modrinth]
 mod-id = "lfHFW1mp"
-version = "qolm27Hq"
+version = "8eitHTkG"
