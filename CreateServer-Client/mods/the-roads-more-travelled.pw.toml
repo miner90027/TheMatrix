@@ -1,13 +1,13 @@
 name = "The Roads More Travelled [TRMT]"
-filename = "trmt-0.5.1-1.21.1-neoforge.jar"
+filename = "trmt-0.6-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3d2a0b7c28390a8ebe590945aea9fa1208d88c36"
+hash = "ddea7b215199d1d50177b58f29be6bd59740b6fe"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8174511
+file-id = 9781562
 project-id = 1512955

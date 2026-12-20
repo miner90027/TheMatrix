@@ -1,13 +1,13 @@
 name = "Homesteads - Villager Expansion & New Professions"
-filename = "homesteads-3.0.0-for-neoforge-1.21.1.jar"
+filename = "homesteads-3.0.1-for-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "70dceea42cb61491fc1150f4d0198c4e492bbc7f"
+hash = "2c514f8726da65f09d1b8872cc5ea7b39e2d8205"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9216619
+file-id = 10288542
 project-id = 1336255

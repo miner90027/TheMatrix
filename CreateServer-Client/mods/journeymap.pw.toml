@@ -1,13 +1,13 @@
 name = "JourneyMap"
-filename = "journeymap-neoforge-1.21.1-6.0.9.jar"
+filename = "journeymap-neoforge-1.21.1-6.0.11.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "3a5c86e620a7d5aa53b6e42ca4a1577bbba1d332"
+hash = "aadce29735396d33d7efdf8713d5d740f8aa48cf"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8923668
+file-id = 10140858
 project-id = 32274

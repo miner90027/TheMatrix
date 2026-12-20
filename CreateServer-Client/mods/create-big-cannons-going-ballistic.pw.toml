@@ -1,13 +1,13 @@
 name = "Create Big Cannons: Going Ballistic"
-filename = "cbc_going_ballistic-0.3.2.jar"
+filename = "cbc_going_ballistic-0.3.4.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "0d5e33b634a10a66715e4426257d5964e6f3aec6"
+hash = "a7cd753d831a5a57b7c82141bb13dca2ea7b3d88"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9403074
+file-id = 10296916
 project-id = 1541510

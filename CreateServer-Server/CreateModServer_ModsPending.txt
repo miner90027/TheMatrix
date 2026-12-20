@@ -22,57 +22,6 @@ scp -r -P * config miner90027@*:/home/miner90027/backups/crafty/servers/c6ea8265
 
 -- Needing Updates --
 
-+ Amendments
-+ Achitectury
-+ Areas
-+ Balm
-+ Beautified Chat Server
-+ Burnt
-+ Cloth Config v15 API
-+ Collective
-+ Create Aero
-+ Create Big Cannons: Going Ballistic
-+ Create encased
-+ Create Grappling Hooks
-X Create Stuff & additions -- keep version 2.1.4b or it causes crashes
-+ Create Advanced Optimization
-+ Create connected
-+ Create Copycats+
-+ Create Redstone Link GUI
-+ Curios API
-+ Deployer
-+ diegesis
-+ entityculling
-+ field guide
-+ geckoLib 4
-+ Gravestone Curios Compatibility
-+ Hands on delight
-+ homesteads
-+ immersive overlays
-+ immersive paintings
-+ jade
-+ journeymap
-+ JEI
-+ JER
-+ Lambdynamiclights
-+ ModernFix
-+ moonlight lib
-+ Random Village Names
-+ Redomesticate
-+ Room for two
-+ Sable Cleanup Tools
-+ Simple Voicechat
-+ Sophisticated Backpacks
-+ Sophisticated core
-+ Sound phyisics remastered
-+ supplemnetaries
-+ the roads more traveled
-+ underground worlds
-+ Create Radars
-+ Kotlin for Forge
-+ Aero Portals
-+ better advanced tooltips
-+ Roxy
 
 -- Neoforge & MC --
 
@@ -114,8 +63,6 @@ X Create Stuff & additions -- keep version 2.1.4b or it causes crashes
 + Create train parts
 + Create Stuff N' Additions Tank Curios Compat
 
-+ mezz_config -- required for JEI update
-+ asphodel_api -- required for immersiveoverlays update
 
 
 (Only if can be on the server w/o requiring the client to have Voxy enabled. As Voxy is currently set as an optional mod & would like to keep it that way.)

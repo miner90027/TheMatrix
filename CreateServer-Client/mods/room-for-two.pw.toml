@@ -1,13 +1,13 @@
 name = "Room For Two"
-filename = "roomfortwo-neoforge-1.21.1-0.3.0.jar"
+filename = "roomfortwo-neoforge-1.21.1-0.3.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8c9f661619108b541b3d15f29e8b02e90bdedef0"
+hash = "44234aaac4231720a64b639ba3e5197cdad54f4e"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8849195
+file-id = 10332205
 project-id = 1548166

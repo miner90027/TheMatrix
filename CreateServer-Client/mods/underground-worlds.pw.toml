@@ -1,13 +1,13 @@
 name = "Underground Worlds"
-filename = "undergroundworlds-neoforge-3.0.2-1.21.1.jar"
+filename = "undergroundworlds-neoforge-3.0.4-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "681d8c8d6a8960c112c7f2499a2bfefb05bd4901"
+hash = "2eb20036e3d1ee1c8b61e3c077b113409ae85d99"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8173750
+file-id = 10390449
 project-id = 918314
