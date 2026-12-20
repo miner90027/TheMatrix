@@ -420,11 +420,6 @@ hash = "9843140e38f07e66ddaf6b64820824a7f7f9e2f849fe7e2ad29ccb8cf519536c"
 metafile = true
 
 [[files]]
-file = "mods/create-extra-gauges.pw.toml"
-hash = "80303b4d6acd243e1796b5debec43f53ee8b84b2bc84c4afe2af678680fd9cfe"
-metafile = true
-
-[[files]]
 file = "mods/create-firefighting-additions.pw.toml"
 hash = "dbf79631fd481c20b2005f37731be8576deadc1e332a35a8860eb7ed9606e9cd"
 metafile = true
@@ -657,6 +652,11 @@ metafile = true
 [[files]]
 file = "mods/explosive-enhancement-neoforge.pw.toml"
 hash = "adaf48f66a09d2ee6176b134a065c70733aaaaf19bc75eb32c8c76973a63de59"
+metafile = true
+
+[[files]]
+file = "mods/extra-gauges.pw.toml"
+hash = "eaa28c53c22e9f5f35541145a51ab3f2e5a76bfd6a70f663a1099c40dff12ef4"
 metafile = true
 
 [[files]]
