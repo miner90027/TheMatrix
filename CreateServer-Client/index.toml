@@ -46,7 +46,7 @@ metafile = true
 
 [[files]]
 file = "mods/areas.pw.toml"
-hash = "7c8d0e6af1df573e77c6837f1028148bed01be021280336a6ec803e03a6233be"
+hash = "cfe25854a92cf7cf0b54a956e2442e5249b8441d8f40bdbe4c837a4f0ad8907b"
 metafile = true
 
 [[files]]
