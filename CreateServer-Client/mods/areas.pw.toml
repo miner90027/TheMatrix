@@ -1,13 +1,13 @@
 name = "Areas"
-filename = "areas-26.4.1-8.1.jar"
+filename = "areas-1.21.1-8.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/NWvsqJ2Z/versions/q0789HPN/areas-26.4.1-8.1.jar"
+url = "https://cdn.modrinth.com/data/NWvsqJ2Z/versions/9eVnwLoS/areas-1.21.1-8.1.jar"
 hash-format = "sha512"
-hash = "2829b995e257930316c62da67020e18219765cbef962a7516e14eccde6fcf3849f3cada8fe93f3fd27c29cdaf97ed9091d485030af44bb7fa439c59a240ae946"
+hash = "3f26a88915c7210d92da88daa293132ec5a7c0ee591f5c594ba9613e471063a85e2abc23cb68ec2eb210549108b2299382e36d39bd142b9554bfd221f405cb40"
 
 [update]
 [update.modrinth]
 mod-id = "NWvsqJ2Z"
-version = "q0789HPN"
+version = "9eVnwLoS"
