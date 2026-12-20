@@ -36,6 +36,7 @@ scp -r -P * config miner90027@*:/home/miner90027/backups/crafty/servers/c6ea8265
 -- Both --
 
 Immersive Furniture
+Immersive Portals Revamped
 
 -- Client --
 

@@ -795,11 +795,6 @@ hash = "b60ac6a1cb0b712664cce92dce61a139b851ff756604e2f2ba373aceda4bcfc3"
 metafile = true
 
 [[files]]
-file = "mods/immersive-portals-aeronautics.pw.toml"
-hash = "22a9a425634017cdbe81428ea45187280a24fb906cdb6ff102b0afd2e5ed6530"
-metafile = true
-
-[[files]]
 file = "mods/interiors.pw.toml"
 hash = "69b39b9ae4625d2b3b8b48974ef9447e28286a06bfdaf12f986a3da8efd76ae6"
 metafile = true
