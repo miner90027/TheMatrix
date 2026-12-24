@@ -596,7 +596,7 @@ metafile = true
 
 [[files]]
 file = "mods/dress-my-cat.pw.toml"
-hash = "9ea860f8c4c3860a928697f6325f51c1a6f8a21838aeb2e45b132a762b1b39b9"
+hash = "dd54f457a9f3dee1a48863a546e1b2c585ae94548945bdc6c9722ee52ac0dced"
 metafile = true
 
 [[files]]

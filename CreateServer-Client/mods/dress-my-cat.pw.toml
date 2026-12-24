@@ -6,7 +6,6 @@ side = "both"
 url = "https://www.curseforge.com/api/v1/mods/1871174/files/10529879/download"
 hash-format = "sha1"
 hash = "f2bb07c8bd1dd751e1613c3214a462b7aa913372"
-mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
