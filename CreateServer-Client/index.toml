@@ -240,11 +240,6 @@ hash = "95aeabd9d27458caa5cc8e9713ef175d73bf363f3a906e16d61536b8fd3d53dc"
 metafile = true
 
 [[files]]
-file = "mods/config-cleanup.pw.toml"
-hash = "e6102f82d2c6ee23248be9dec0d254a5309e45c9ee9cf523d4b14f09ca7f5385"
-metafile = true
-
-[[files]]
 file = "mods/configured.pw.toml"
 hash = "af4dc4828902eae1784568632a749fe9a442943f1570ac0ba3ea75e79934be41"
 metafile = true
