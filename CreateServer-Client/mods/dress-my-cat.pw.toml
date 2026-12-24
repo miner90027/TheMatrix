@@ -3,6 +3,7 @@ filename = "dressmycat-neoforge-1.21.1-1.2.0.jar"
 side = "both"
 
 [download]
+url = "https://www.curseforge.com/minecraft/mc-mods/dress-my-cat/download/10529879"
 hash-format = "sha1"
 hash = "f2bb07c8bd1dd751e1613c3214a462b7aa913372"
 mode = "metadata:curseforge"
