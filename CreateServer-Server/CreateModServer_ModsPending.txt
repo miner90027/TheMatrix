@@ -38,11 +38,11 @@ scp -r -P * config miner90027@*:/home/miner90027/backups/crafty/servers/c6ea8265
 Immersive Furniture
 Immersive Portals Revamped
 Create: New Furnitures
-Async
+dress my cat
 
+
+Async
 tt20
-scalablelux
-verymanyplayers (fabric)
 config cleanup
 
 -- Client --
