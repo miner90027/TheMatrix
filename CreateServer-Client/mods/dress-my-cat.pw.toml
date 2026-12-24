@@ -1,0 +1,13 @@
+name = "Dress My Cat!"
+filename = "dressmycat-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://www.curseforge.com/api/v1/mods/1871174/files/10529879/download"
+hash-format = "sha1"
+hash = "f2bb07c8bd1dd751e1613c3214a462b7aa913372"
+
+[update]
+[update.curseforge]
+file-id = 10529879
+project-id = 1871174

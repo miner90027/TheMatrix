@@ -65,6 +65,11 @@ hash = "8431aacbf4f1d0399d7b4c82ae9700501d773daf388ddf2c1ae6b06c8e1b640b"
 metafile = true
 
 [[files]]
+file = "mods/async.pw.toml"
+hash = "176f5dc52a0d2338047c2a7fcbf3122be0d8cbcc28f83dbf64fe22d2cc676eda"
+metafile = true
+
+[[files]]
 file = "mods/asynclogger.pw.toml"
 hash = "3bd17a25e5724787b7e2c4200bc004592494a4ab959a5f1c4cb8cb4d6b844a3f"
 metafile = true
@@ -587,6 +592,11 @@ metafile = true
 [[files]]
 file = "mods/diegesis-api.pw.toml"
 hash = "5df8e50162827efd3b2285f1cc5559ffa9fab3cefcb10583fa2fcbaed73f1d72"
+metafile = true
+
+[[files]]
+file = "mods/dress-my-cat.pw.toml"
+hash = "dd54f457a9f3dee1a48863a546e1b2c585ae94548945bdc6c9722ee52ac0dced"
 metafile = true
 
 [[files]]
@@ -1237,6 +1247,11 @@ metafile = true
 [[files]]
 file = "mods/toast-control.pw.toml"
 hash = "29d1e04030fcbdad4ee91eb9bc0b0d6b8907ffe967c9bd0543e8bb7e3dab5282"
+metafile = true
+
+[[files]]
+file = "mods/tt20.pw.toml"
+hash = "c03408d0bc47c071d523b2ff3710a1a4ad3ce9d9c4ac3c3ba2b85575d59b80fc"
 metafile = true
 
 [[files]]
