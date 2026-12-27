@@ -495,6 +495,11 @@ hash = "17e20682a1ca21de7c0893eba426fcc698b23c8670bc91506e45ef0f51125b87"
 metafile = true
 
 [[files]]
+file = "mods/create-steam-n-rails.pw.toml"
+hash = "6dc285a3a4fe5b9c55fcbd8fe236f48e02bea012e460c46bd472ad254345587c"
+metafile = true
+
+[[files]]
 file = "mods/create-stuff-additions.pw.toml"
 hash = "5de4795ed5c92e6f4013057bbf3374ea348ed0c8d6e7468a203573aa623c1f70"
 metafile = true
@@ -1197,11 +1202,6 @@ metafile = true
 [[files]]
 file = "mods/ssrd.pw.toml"
 hash = "e9729222b509d513cd3270b8c59a5f257432647f06651b4d94825e1738a845a3"
-metafile = true
-
-[[files]]
-file = "mods/steam-n-rails-neoforge.pw.toml"
-hash = "a2681409a01e496281b21d383cb28043efc4425f7110d21dfd8b6362e258a817"
 metafile = true
 
 [[files]]

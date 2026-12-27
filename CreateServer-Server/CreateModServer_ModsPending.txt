@@ -22,6 +22,7 @@ scp -r -P * config miner90027@*:/home/miner90027/backups/crafty/servers/c6ea8265
 
 -- Needing Updates --
 
+Steam'n'Rails -- Move to official version
 
 -- Neoforge & MC --
 
