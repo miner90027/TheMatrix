@@ -159,3 +159,21 @@ name = "no"
 
 [metafile.better-capes]
 flavors = "cape_on"
+
+#######################################
+###           Fancy Menu           ###
+#######################################
+
+[flavor_groups.fancy_menu]
+name = "Rediculously Fancy Main Menu"
+description = "Installs the Dreams Menu mod which changes the main menu screen to be super fancy and animated. Also adds new loading and disconnect animations. This mod is purely cosmetic and does not affect gameplay in any way. It is purely for fun."
+
+[[flavor_groups.fancy_menu.choices]]
+id = "fancy_menu_on"
+name = "yes"
+[[flavor_groups.fancy_menu.choices]]
+id = "fancy_menu_off"
+name = "no"
+
+[metafile.dreams-menu]
+flavors = "fancy_menu_on"

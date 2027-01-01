@@ -595,6 +595,11 @@ hash = "5df8e50162827efd3b2285f1cc5559ffa9fab3cefcb10583fa2fcbaed73f1d72"
 metafile = true
 
 [[files]]
+file = "mods/dreams-menu.pw.toml"
+hash = "d9de8b4dadcfc22d50c5d55feb02dca42f3ecd61bd2bec487a4452da3176f4e9"
+metafile = true
+
+[[files]]
 file = "mods/dress-my-cat.pw.toml"
 hash = "dd54f457a9f3dee1a48863a546e1b2c585ae94548945bdc6c9722ee52ac0dced"
 metafile = true
